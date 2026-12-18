@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meu calendário • Entre Nós</title>
+<link rel="stylesheet" href="../styles/site.css">
+<link rel="stylesheet" href="../styles/estados.css">
+</head>
+<body>
+<header>
+ <div class="header"><a href="calendario.html" aria-label="Entre Nós, início"><span class="brand"><span class="mark"><svg class="ico heart" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21 3.6 12C-2 5 7 0 12 6c5-6 14-1 8.4 6Z"/></svg><svg class="ico spark" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2Q11 11 2 12q9 1 10 10 1-9 10-10Q13 11 12 2Z"/></svg></span>Entre Nós</span></a>
+ <nav aria-label="Principal"><a href="calendario.html" aria-current="page"><svg class="ico calendar" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2M7 3v4m10-4v4M3 10h18M8 14h1m3 0h1m3 0h1M8 17h1m3 0h1"/></svg>Calendário</a><a href="galeria.html" ><svg class="ico gallery" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h14q2 0 2 2v14q0 2-2 2H5q-2 0-2-2V5q0-2 2-2M3 17l5-5 3 3 5-6 5 6M9 8a1 1 0 1 0 0 .1Z"/></svg>Galeria</a><a href="grupos.html" ><svg class="ico groups" aria-hidden="true" viewBox="0 0 24 24"><path d="M14 20v-1a6 5 0 0 0-12 0v1M8 4a3.5 3.5 0 1 1-.1 0M16 4a3.5 3.5 0 0 1 0 7m1 3q5 0 5 6"/></svg>Grupos</a></nav>
+ <details class="account"><summary><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span>Sisi<svg class="ico down" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
+ <div class="dropdown panel"><a class="text" href="guia.html"><svg class="ico book" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5Q17 3 12 6v14"/></svg>Guia de estilos</a><a class="text" href="roteiro.html"><svg class="ico spark" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2Q11 11 2 12q9 1 10 10 1-9 10-10Q13 11 12 2Z"/></svg>Cenários de teste</a><a class="text" href="../index.html"><svg class="ico exit" aria-hidden="true" viewBox="0 0 24 24"><path d="M10 4H4v16h6m-1-8h12m-5-5 5 5-5 5"/></svg>Sair da conta</a></div></details></div>
+ 
+</header>
+<main class="container">
+<div class="heading"><div><h1>Meu calendário</h1><p>Sua disponibilidade é compartilhada com todos os seus grupos.</p></div><div class="actions"><a class="btn" href="#editar"><svg class="ico calendar" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2M7 3v4m10-4v4M3 10h18M8 14h1m3 0h1m3 0h1M8 17h1m3 0h1"/></svg>Editar disponibilidade</a></div></div><div class="note success" role="status"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg><div>Disponibilidade atualizada para 16 de dezembro.</div></div><div class="dashboard">
+ <section class="panel month">
+ <div class="row"><h2>Dezembro <span>2026</span></h2><div class="actions"><a class="btn secondary" href="calendario.html">Hoje</a><a class="iconbtn" aria-label="Mês anterior" href="calendario-11.html"><svg class="ico left" aria-hidden="true" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></a><a class="iconbtn" aria-label="Próximo mês" href="calendario-1.html"><svg class="ico right" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></a></div></div>
+ <div class="gridcal">
+ <b>Dom</b><b>Seg</b><b>Ter</b><b>Qua</b><b>Qui</b><b>Sex</b><b>Sáb</b>
+ <span class="muted">29</span><span class="muted">30</span>
+ <label class="cell"><input type="radio" id="d1" name="dia"  aria-label="1 de Dezembro"><span>1</span><span class="status occupied"><svg class="ico busy" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10"/></svg>Ocupado</span></label>
+<label class="cell"><input type="radio" id="d2" name="dia"  aria-label="2 de Dezembro"><span>2</span><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></label>
+<label class="cell"><input type="radio" id="d3" name="dia"  aria-label="3 de Dezembro"><span>3</span><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></label>
+<label class="cell"><input type="radio" id="d4" name="dia"  aria-label="4 de Dezembro"><span>4</span><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></label>
+<label class="cell"><input type="radio" id="d5" name="dia"  aria-label="5 de Dezembro"><span>5</span><span class="status occupied"><svg class="ico busy" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10"/></svg>Ocupado</span></label>
+<label class="cell"><input type="radio" id="d6" name="dia"  aria-label="6 de Dezembro"><span>6</span><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></label>
+<label class="cell"><input type="radio" id="d7" name="dia"  aria-label="7 de Dezembro"><span>7</span><span class="status occupied"><svg class="ico busy" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10"/></svg>Ocupado</span></label>
+<label class="cell"><input type="radio" id="d8" name="dia"  aria-label="8 de Dezembro"><span>8</span><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></label>
+<label class="cell"><input type="radio" id="d9" name="dia"  aria-label="9 de Dezembro"><span>9</span><span class="status occupied"><svg class="ico busy" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10"/></svg>Ocupado</span></label>
+<label class="cell"><input type="radio" id="d10" name="dia"  aria-label="10 de Dezembro"><span>10</span><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></label>
+<label class="cell"><input type="radio" id="d11" name="dia"  aria-label="11 de Dezembro"><span>11</span><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></label>
+<label class="cell"><input type="radio" id="d12" name="dia"  aria-label="12 de Dezembro"><span>12</span><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></label>
+<label class="cell"><input type="radio" id="d13" name="dia"  aria-label="13 de Dezembro"><span>13</span><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></label>
+<label class="cell"><input type="radio" id="d14" name="dia"  aria-label="14 de Dezembro"><span>14</span><span class="status occupied"><svg class="ico busy" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10"/></svg>Ocupado</span></label>
+<label class="cell"><input type="radio" id="d15" name="dia"  aria-label="15 de Dezembro"><span>15</span><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></label>
+<label class="cell"><input type="radio" id="d16" name="dia" checked aria-label="16 de Dezembro"><span>16</span><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></label>
+<label class="cell"><input type="radio" id="d17" name="dia"  aria-label="17 de Dezembro"><span>17</span><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></label>
+<label class="cell"><input type="radio" id="d18" name="dia"  aria-label="18 de Dezembro"><span>18</span><span class="outing"><svg class="ico heart" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21 3.6 12C-2 5 7 0 12 6c5-6 14-1 8.4 6Z"/></svg>Pizza</span></label>
+<label class="cell"><input type="radio" id="d19" name="dia"  aria-label="19 de Dezembro"><span>19</span><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></label>
+<label class="cell"><input type="radio" id="d20" name="dia"  aria-label="20 de Dezembro"><span>20</span><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></label>
+<label class="cell"><input type="radio" id="d21" name="dia"  aria-label="21 de Dezembro"><span>21</span><span class="status occupied"><svg class="ico busy" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10"/></svg>Ocupado</span></label>
+<label class="cell"><input type="radio" id="d22" name="dia"  aria-label="22 de Dezembro"><span>22</span><span class="outing"><svg class="ico heart" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21 3.6 12C-2 5 7 0 12 6c5-6 14-1 8.4 6Z"/></svg>Café</span></label>
+<label class="cell"><input type="radio" id="d23" name="dia"  aria-label="23 de Dezembro"><span>23</span><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></label>
+<label class="cell"><input type="radio" id="d24" name="dia"  aria-label="24 de Dezembro"><span>24</span><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></label>
+<label class="cell"><input type="radio" id="d25" name="dia"  aria-label="25 de Dezembro"><span>25</span><span class="status occupied"><svg class="ico busy" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10"/></svg>Ocupado</span></label>
+<label class="cell"><input type="radio" id="d26" name="dia"  aria-label="26 de Dezembro"><span>26</span><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></label>
+<label class="cell"><input type="radio" id="d27" name="dia"  aria-label="27 de Dezembro"><span>27</span><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></label>
+<label class="cell"><input type="radio" id="d28" name="dia"  aria-label="28 de Dezembro"><span>28</span><span class="status occupied"><svg class="ico busy" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10"/></svg>Ocupado</span></label>
+<label class="cell"><input type="radio" id="d29" name="dia"  aria-label="29 de Dezembro"><span>29</span><span class="status occupied"><svg class="ico busy" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10"/></svg>Ocupado</span></label>
+<label class="cell"><input type="radio" id="d30" name="dia"  aria-label="30 de Dezembro"><span>30</span><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></label>
+<label class="cell"><input type="radio" id="d31" name="dia"  aria-label="31 de Dezembro"><span>31</span><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></label>
+ <span class="muted">1</span><span class="muted">2</span>
+ </div><div class="legend"><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span><span class="status occupied"><svg class="ico busy" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10"/></svg>Ocupado</span><span class="outing"><svg class="ico heart" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21 3.6 12C-2 5 7 0 12 6c5-6 14-1 8.4 6Z"/></svg>Saída</span></div>
+ </section>
+ <aside>
+ <section class="panel daily">
+ <div class="dayinfo day1">
+ <small class="eyebrow">Terça-feira</small><h2>1 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>14h – 17h</small></div><span class="status occupied"><svg class="ico busy" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10"/></svg>Ocupado</span></div>
+ </div>
+<div class="dayinfo day2">
+ <small class="eyebrow">Quarta-feira</small><h2>2 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></div>
+ </div>
+<div class="dayinfo day3">
+ <small class="eyebrow">Quinta-feira</small><h2>3 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></div>
+ </div>
+<div class="dayinfo day4">
+ <small class="eyebrow">Sexta-feira</small><h2>4 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></div>
+ </div>
+<div class="dayinfo day5">
+ <small class="eyebrow">Sábado</small><h2>5 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>14h – 17h</small></div><span class="status occupied"><svg class="ico busy" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10"/></svg>Ocupado</span></div>
+ </div>
+<div class="dayinfo day6">
+ <small class="eyebrow">Domingo</small><h2>6 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></div>
+ </div>
+<div class="dayinfo day7">
+ <small class="eyebrow">Segunda-feira</small><h2>7 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status occupied"><svg class="ico busy" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10"/></svg>Ocupado</span></div>
+ </div>
+<div class="dayinfo day8">
+ <small class="eyebrow">Terça-feira</small><h2>8 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></div>
+ </div>
+<div class="dayinfo day9">
+ <small class="eyebrow">Quarta-feira</small><h2>9 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>14h – 17h</small></div><span class="status occupied"><svg class="ico busy" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10"/></svg>Ocupado</span></div>
+ </div>
+<div class="dayinfo day10">
+ <small class="eyebrow">Quinta-feira</small><h2>10 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></div>
+ </div>
+<div class="dayinfo day11">
+ <small class="eyebrow">Sexta-feira</small><h2>11 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></div>
+ </div>
+<div class="dayinfo day12">
+ <small class="eyebrow">Sábado</small><h2>12 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></div>
+ </div>
+<div class="dayinfo day13">
+ <small class="eyebrow">Domingo</small><h2>13 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></div>
+ </div>
+<div class="dayinfo day14">
+ <small class="eyebrow">Segunda-feira</small><h2>14 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status occupied"><svg class="ico busy" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10"/></svg>Ocupado</span></div>
+ </div>
+<div class="dayinfo day15">
+ <small class="eyebrow">Terça-feira</small><h2>15 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></div>
+ </div>
+<div class="dayinfo day16">
+ <small class="eyebrow">Quarta-feira</small><h2>16 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></div>
+ </div>
+<div class="dayinfo day17">
+ <small class="eyebrow">Quinta-feira</small><h2>17 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></div>
+ </div>
+<div class="dayinfo day18">
+ <small class="eyebrow">Sexta-feira</small><h2>18 de dezembro</h2>
+ <div class="note success" role="status"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg><div>Noite de pizza · 19h</div></div>
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>19h – 21h</small></div><span class="status occupied"><svg class="ico busy" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10"/></svg>Ocupado</span></div>
+ </div>
+<div class="dayinfo day19">
+ <small class="eyebrow">Sábado</small><h2>19 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></div>
+ </div>
+<div class="dayinfo day20">
+ <small class="eyebrow">Domingo</small><h2>20 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></div>
+ </div>
+<div class="dayinfo day21">
+ <small class="eyebrow">Segunda-feira</small><h2>21 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status occupied"><svg class="ico busy" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10"/></svg>Ocupado</span></div>
+ </div>
+<div class="dayinfo day22">
+ <small class="eyebrow">Terça-feira</small><h2>22 de dezembro</h2>
+ <div class="note success" role="status"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg><div>Café da turma · 10h</div></div>
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>10h – 12h</small></div><span class="status occupied"><svg class="ico busy" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10"/></svg>Ocupado</span></div>
+ </div>
+<div class="dayinfo day23">
+ <small class="eyebrow">Quarta-feira</small><h2>23 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></div>
+ </div>
+<div class="dayinfo day24">
+ <small class="eyebrow">Quinta-feira</small><h2>24 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></div>
+ </div>
+<div class="dayinfo day25">
+ <small class="eyebrow">Sexta-feira</small><h2>25 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>14h – 17h</small></div><span class="status occupied"><svg class="ico busy" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10"/></svg>Ocupado</span></div>
+ </div>
+<div class="dayinfo day26">
+ <small class="eyebrow">Sábado</small><h2>26 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></div>
+ </div>
+<div class="dayinfo day27">
+ <small class="eyebrow">Domingo</small><h2>27 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></div>
+ </div>
+<div class="dayinfo day28">
+ <small class="eyebrow">Segunda-feira</small><h2>28 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status occupied"><svg class="ico busy" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10"/></svg>Ocupado</span></div>
+ </div>
+<div class="dayinfo day29">
+ <small class="eyebrow">Terça-feira</small><h2>29 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>14h – 17h</small></div><span class="status occupied"><svg class="ico busy" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10"/></svg>Ocupado</span></div>
+ </div>
+<div class="dayinfo day30">
+ <small class="eyebrow">Quarta-feira</small><h2>30 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></div>
+ </div>
+<div class="dayinfo day31">
+ <small class="eyebrow">Quinta-feira</small><h2>31 de dezembro</h2>
+ 
+ <div class="person"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><div><b>Minha agenda</b><small>Dia inteiro</small></div><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></div>
+ </div>
+ <a class="text" href="#editar"><svg class="ico calendar" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2M7 3v4m10-4v4M3 10h18M8 14h1m3 0h1m3 0h1M8 17h1m3 0h1"/></svg>Editar disponibilidade de 16/12</a>
+ </section>
+ <section class="panel plans"><h2>Próximas saídas</h2>
+ 
+ <a class="event" href="#pizza"><span class="datebox">18<small>DEZ</small></span><span><b>Noite de pizza</b><small>19h · Nata</small></span><svg class="ico right" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></a>
+ <a class="event" href="#cafe"><span class="datebox">22<small>DEZ</small></span><span><b>Café da turma</b><small>10h · Clube do café</small></span><svg class="ico right" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></a>
+ 
+ </section>
+ <section class="panel shortcut"><div class="row"><h2>Meus grupos</h2><a class="text" href="grupos.html">Ver todos</a></div><a class="row groupLink" href="cal-nata.html"><span class="stack"><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><span class="avatar art1"><img alt="" src="../assets/bia-personagem.png"></span><span class="avatar art2"><img alt="" src="../assets/joao-personagem.png"></span><span class="avatar art3"><img alt="" src="../assets/marcos-personagem.png"></span></span>Nata<svg class="ico right" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></a><a class="row groupLink" href="cal-cafe.html"><span class="stack"><span class="avatar art1"><img alt="" src="../assets/bia-personagem.png"></span><span class="avatar art0"><img alt="" src="../assets/ana-personagem.png"></span><span class="avatar art3"><img alt="" src="../assets/marcos-personagem.png"></span></span>Clube do café<svg class="ico right" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></a></section>
+ </aside></div><section id="editar" class="overlay" role="dialog" aria-labelledby="title-editar" tabindex="-1">
+<div class="dialog panel"><div class="row"><h2 id="title-editar">Minha disponibilidade</h2><a class="iconbtn" aria-label="Fechar" href="#"><svg class="ico close" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></a></div>
+<p>Exemplo de 16 de dezembro. Seus grupos veem apenas os horários livres ou ocupados.</p>
+ <form action="calendario-ocupado.html"><label class="check"><input type="checkbox" checked> Dia inteiro</label>
+ <div class="pair"><label class="field">Início<span><input type="time" value="09:00"  required></span><small class="invalidHelp">Confira o horário.</small></label><label class="field">Fim<span><input type="time" value="12:00"  required></span><small class="invalidHelp">Confira o horário.</small></label></div>
+ <fieldset><legend>Como você está nesse período?</legend><div class="options"><label><input type="radio" name="estado" value="livre"><span class="status free"><svg class="ico ok" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12l3 3 7-7"/></svg>Livre</span></label><label><input type="radio" name="estado" value="ocupado" checked><span class="status occupied"><svg class="ico busy" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10"/></svg>Ocupado</span></label></div></fieldset>
+ <div class="actions"><a class="btn secondary" href="#">Cancelar</a><button class="btn savebusy">Salvar</button><button class="btn savefree" formaction="calendario-livre.html">Salvar</button><button class="btn savetime" formaction="calendario-horario.html">Salvar</button></div></form>
+</div></section><section id="pizza" class="overlay" role="dialog" aria-labelledby="title-pizza" tabindex="-1">
+<div class="dialog panel"><div class="row"><h2 id="title-pizza">Noite de pizza</h2><a class="iconbtn" aria-label="Fechar" href="#"><svg class="ico close" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></a></div>
+<p>Nata · 18/12/2026, 19h às 21h<br>Pizzaria da Praça</p><a class="btn" href="fotos-nata.html"><svg class="ico gallery" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h14q2 0 2 2v14q0 2-2 2H5q-2 0-2-2V5q0-2 2-2M3 17l5-5 3 3 5-6 5 6M9 8a1 1 0 1 0 0 .1Z"/></svg>Galeria do grupo</a>
+</div></section><section id="cafe" class="overlay" role="dialog" aria-labelledby="title-cafe" tabindex="-1">
+<div class="dialog panel"><div class="row"><h2 id="title-cafe">Café da turma</h2><a class="iconbtn" aria-label="Fechar" href="#"><svg class="ico close" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></a></div>
+<p>Clube do café · 22/12/2026, 10h às 12h<br>Café do Centro</p><a class="btn" href="fotos-cafe.html"><svg class="ico gallery" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h14q2 0 2 2v14q0 2-2 2H5q-2 0-2-2V5q0-2 2-2M3 17l5-5 3 3 5-6 5 6M9 8a1 1 0 1 0 0 .1Z"/></svg>Galeria do grupo</a>
+</div></section>
+</main>
+<footer><span><svg class="ico heart" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21 3.6 12C-2 5 7 0 12 6c5-6 14-1 8.4 6Z"/></svg> Entre Nós · Protótipo com cenários fixos</span><a class="text" href="roteiro.html">Cenários de teste</a><a class="text" href="guia.html"><svg class="ico book" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5Q17 3 12 6v14"/></svg>Guia de estilos</a></footer>
+</body>
+</html>
